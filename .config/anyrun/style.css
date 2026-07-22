@@ -46,7 +46,6 @@ label.match {
 
 label.match.title {
     font-size: 14px;
-    color: @desc-color;
 }
 
 label.match.description {

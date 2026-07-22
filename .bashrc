@@ -152,6 +152,6 @@ export PSQL_HISTORY="$XDG_CACHE_HOME/psql_history"
 export GPG_TTY=$(tty)
 
 # kimi-code
-export KIMI_CODE_HOME="$XDG_CONFIG_HOME/kimi-code"
-export PATH="$KIMI_CODE_HOME/bin/:$PATH"
+# export KIMI_CODE_HOME="$XDG_CONFIG_HOME/kimi-code"
+# export PATH="$KIMI_CODE_HOME/bin/:$PATH"
 

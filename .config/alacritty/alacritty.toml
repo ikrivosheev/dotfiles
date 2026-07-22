@@ -69,7 +69,7 @@ startup_mode = "Windowed"
 title = "Alacritty"
 dimensions = { columns = 95, lines = 75 }
 opacity = 1
-padding = { x = 10, y = 10 }
+padding = { x = 8, y = 8 }
 
 [general]
 live_config_reload = true

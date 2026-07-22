@@ -6,7 +6,6 @@
   "modules-left": ["niri/workspaces", "niri/window"],
   "modules-center": ["clock"],
   "modules-right": [
-    "idle_inhibitor",
     "niri/language",
     "backlight",
     "pulseaudio",
@@ -15,13 +14,6 @@
     "tray",
     "custom/power",
   ],
-  "idle_inhibitor": {
-    "format": "{icon}",
-    "format-icons": {
-      "activated": "",
-      "deactivated": "",
-    },
-  },
   "tray": {
     "spacing": 4,
   },
@@ -48,7 +40,7 @@
   "backlight": {
     "device": "intel_backlight",
     "format": "<span color='#62BA46'>{icon}</span> {percent}%",
-    "format-icons": ["", "", ""],
+    "format-icons": ["", "󱎖", ""],
     "on-scroll-up": "xbacklight -inc 1",
     "on-scroll-down": "xbacklight -dec 1",
     "tooltip": false,
@@ -64,12 +56,12 @@
     "full-at": 79,
     "format-time": "{H}:{m}",
     "format": "<span color='#c74028'>{icon}</span> {capacity}%",
-    "format-charging": "<span color='#c74028'></span> {capacity}%",
+    "format-charging": "<span color='#c74028'>󰂄</span> {capacity}%",
     "format-alt": "<span color='#c74028'>{icon}</span> {time}",
-    "format-icons": ["", "", "", "", ""],
+    "format-icons": ["󰁺", "󰁼", "󰁾", "󰂀", "󰁹"],
   },
   "network": {
-    "interface": "wlp0*",
+    "interface": "wlp*",
     "interval": 15,
     "format-wifi": "<span color='#fdd888'>{icon}</span> {essid}",
     "format-icons": ["󰤟", "󰤢", "󰤥", "󰤨"],
@@ -79,7 +71,7 @@
   "pulseaudio": {
     "format": "<span color='#c28b12'>{icon}</span> {volume}%",
     "format-bluetooth": "<span color='#c28b12'>{icon}</span> {volume}%",
-    "format-bluetooth-muted": "<span color='#c28b12'></span>",
+    "format-bluetooth-muted": "<span color='#c28b12'></span>",
     "format-muted": "<span color='#c28b12'></span>",
     "format-source": "{volume}%",
     "format-source-muted": "",
