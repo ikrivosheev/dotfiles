@@ -6,6 +6,7 @@
   "modules-left": ["niri/workspaces", "niri/window"],
   "modules-center": ["clock"],
   "modules-right": [
+    "idle_inhibitor",
     "niri/language",
     "backlight",
     "pulseaudio",
@@ -66,7 +67,7 @@
     "format-wifi": "<span color='#fdd888'>{icon}</span> {essid}",
     "format-icons": ["󰤟", "󰤢", "󰤥", "󰤨"],
     "tooltip-format": "{ifname} {ipaddr}/{cidr}",
-    "on-click": "nm-connection-editor",
+    "on-click": "nm-sidebar --toggle",
   },
   "pulseaudio": {
     "format": "<span color='#c28b12'>{icon}</span> {volume}%",
@@ -80,6 +81,16 @@
       "default": ["", "", ""],
     },
     "on-click": "pavucontrol",
+  },
+  "idle_inhibitor": {
+    "format": "{icon}",
+    "format-icons": {
+      "activated": "󰅊",
+      "deactivated": "󰅊",
+    },
+    "tooltip": true,
+    "tooltip-format-activated": "Idle inhibitor: activated",
+    "tooltip-format-deactivated": "Idle inhibitor: deactivated",
   },
   "custom/power": {
     "format": "⏻",

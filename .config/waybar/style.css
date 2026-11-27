@@ -51,6 +51,16 @@ window#waybar {
     border-bottom: 2px solid #fdd888;
 }
 
+#idle_inhibitor {
+    color: #dddddd;
+    border-bottom: 2px solid #303030;
+}
+
+#idle_inhibitor.activated {
+    color: #62ba46;
+    border-bottom: 2px solid #62ba46;
+}
+
 #custom-power {
     font-size: 15px;
 }

@@ -1,0 +1,17 @@
+[Unit]
+Description=Keep dunst in sync with system sleep
+Documentation=man:dunstctl(1) man:loginctl(1)
+PartOf=graphical-session.target
+After=graphical-session.target
+Requisite=graphical-session.target
+After=dunst.service
+Requires=dunst.service
+
+[Service]
+Type=simple
+ExecStart=/home/ikrivosheev/.config/dunst/dunst-sleep-hook.sh
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=dunst.service

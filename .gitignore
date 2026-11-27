@@ -28,6 +28,7 @@
 !.config/systemd/
 !.config/systemd/user/
 !.config/systemd/user/*.service
+!.config/mimeapps.list
 !.local/
 !.local/bin/
 !.local/bin/tools.sh

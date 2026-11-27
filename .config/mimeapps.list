@@ -1,0 +1,10 @@
+
+[Default Applications]
+image/jpeg=org.gnome.Loupe.desktop
+image/png=org.gnome.Loupe.desktop
+image/webp=org.gnome.Loupe.desktop
+image/svg+xml=org.gnome.Loupe.desktop
+
+text/plain=dev.zed.Zed.desktop
+application/json=dev.zed.Zed.desktop
+application/pdf=org.gnome.Evince.desktop

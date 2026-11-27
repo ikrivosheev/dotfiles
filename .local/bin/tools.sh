@@ -1,8 +1,9 @@
 #!/bin/bash
-set -e
+# NOTE: no "set -e" — a failing command (e.g. swaylock already running)
+# must not abort the script before dunst gets unpaused.
 
 lock() {
-  dunstctl set-paused true
+  dunstctl set-paused true || true
   swaylock \
   --daemonize \
 	--screenshots \
@@ -11,19 +12,24 @@ lock() {
 	--indicator-radius 100 \
 	--indicator-thickness 7 \
 	--effect-blur 7x5 \
-	--effect-vignette 0.5:0.5 
+	--effect-vignette 0.5:0.5 || true
+}
 
-  dunstctl set-paused false
+unlock() {
+  dunstctl set-paused false || true
 }
 
 unblank() {
-  dunstctl set-paused false
+  dunstctl set-paused false || true
 }
 
 
-case $1 in 
+case $1 in
     lock)
         lock
+        ;;
+    unlock)
+        unlock
         ;;
     unblank)
         unblank
@@ -44,9 +50,8 @@ case $1 in
         systemctl poweroff
         ;;
     *)
-        echo "Usage: $0 {lock|unlock|logout|suspend|hibernate|reboot|shutdown}"
+        echo "Usage: $0 {lock|unlock|unblank|logout|suspend|hibernate|reboot|shutdown}"
         exit 1
 esac
 
 exit 0
-

@@ -1,6 +1,5 @@
 #!/bin/sh
 
-export XDG_RUNTIME_DIR=/run/user/$(id -u)/
 # Rust
 export CARGO_HOME="${XDG_DATA_HOME:-$HOME/.local/share}/cargo"
 export RUSTUP_HOME="${XDG_DATA_HOME:-$HOME/.local/share}/rustup"
@@ -9,8 +8,10 @@ then
     export PATH="$CARGO_HOME/bin:$PATH"
 fi
 
-eval $(gnome-keyring-daemon --start)
+eval $(gnome-keyring-daemon --start --components=secrets,ssh,pkcs11)
 export SSH_AUTH_SOCK
+export GNOME_KEYRING_CONTROL
+export GNOME_KEYRING_PID
 
 # Terminal
 export TERMINAL="alacritty -e"
